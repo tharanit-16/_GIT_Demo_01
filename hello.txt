@@ -1,0 +1,148 @@
+hello
+
+hello
+
+
+
+Microsoft Windows \[Version 10.0.26300.9974]
+
+(c) Microsoft Corporation. All rights reserved.
+
+
+
+C:\\Users\\TharaniT>cd Downloads
+
+
+
+C:\\Users\\TharaniT\\Downloads>git init
+
+Initialized empty Git repository in C:/Users/TharaniT/Downloads/.git/
+
+
+
+C:\\Users\\TharaniT\\Downloads>git add hello.txt
+
+
+
+C:\\Users\\TharaniT\\Downloads>git status
+
+On branch main
+
+
+
+No commits yet
+
+
+
+Changes to be committed:
+
+&#x20; (use "git rm --cached <file>..." to unstage)
+
+&#x20;       new file:   hello.txt
+
+
+
+Untracked files:
+
+&#x20; (use "git add <file>..." to include in what will be committed)
+
+&#x20;       AUGAIKATA2 34.zip
+
+&#x20;       AUGAIKATA2 34/
+
+&#x20;       Git-2.56.1-64-bit.exe
+
+&#x20;       GitHubDesktopSetup-x64.exe
+
+&#x20;       Python Basics.txt
+
+&#x20;       VSCodeUserSetup-x64-1.147.0.exe
+
+&#x20;       desktop.ini
+
+&#x20;       python-manager-26.4.msix
+
+
+
+
+
+C:\\Users\\TharaniT\\Downloads>git commit -m "adding hello file"
+
+\[main (root-commit) c2bcb69] adding hello file
+
+&#x20;1 file changed, 1 insertion(+)
+
+&#x20;create mode 100644 hello.txt
+
+
+
+C:\\Users\\TharaniT\\Downloads>git push origin main
+
+fatal: 'origin' does not appear to be a git repository
+
+fatal: Could not read from remote repository.
+
+
+
+Please make sure you have the correct access rights
+
+and the repository exists.
+
+
+
+C:\\Users\\TharaniT\\Downloads>git push https://github.com/tharanit-16/Hello.git
+
+Enumerating objects: 3, done.
+
+Counting objects: 100% (3/3), done.
+
+Writing objects: 100% (3/3), 218 bytes | 218.00 KiB/s, done.
+
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+
+To https://github.com/tharanit-16/Hello.git
+
+&#x20;\* \[new branch]      main -> main
+
+
+
+C:\\Users\\TharaniT\\Downloads>
+
+
+
+
+
+###### Note pad file store in GitHub
+
+
+
+\-> save note pad file 
+
+\-> create repo in GitHub
+
+\->open command prompt 
+
+&#x20;   1) Where we store that note pad file that folder name we want to give
+
+&#x20;cd Downloads
+
+&#x20;   2)git init
+
+&#x20;   3)git add (file name) 
+
+if you give git add. Means it will add every files in downloads
+
+&#x20;   4)we want to check it that is correct file 
+
+&#x20;    git status
+
+
+
+&#x20;   5)git commit -m "comments"
+
+&#x20;   6)git push (repo link)
+
+\-> open GitHub refresh Hello file is added
+
+
+
